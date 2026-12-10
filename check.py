@@ -14,7 +14,7 @@ RESIDENCES = {
 }
 # ───────────────────────────────────────────────────────────────────────────
 
-TEXTE_COMPLET = "TEST"
+TEXTE_COMPLET = "Aucun logement disponible"
 TOPIC = os.environ.get("NTFY_TOPIC", "")  # nom secret de votre canal ntfy
 
 
